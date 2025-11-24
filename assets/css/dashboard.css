@@ -1,0 +1,47 @@
+/* assets/css/dashboard.css */
+/* assets/css/dashboard.css */
+
+
+
+.fg-banner {
+    background: #20e0ff;
+    border-radius: 24px;
+    padding: 24px 28px;
+    color: #050821;
+    position: relative;
+    overflow: hidden;
+}
+
+.fg-banner-pill {
+    position: absolute;
+    right: 32px;
+    top: 24px;
+    background: rgba(255,255,255,0.85);
+    border-radius: 999px;
+    padding: 6px 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.fg-stat-number {
+    font-size: 1rem !important;
+}
+
+
+.fg-progress {
+    height: 8px;
+    border-radius: 999px;
+    background: #050821;
+    overflow: hidden;
+}
+
+.fg-progress-bar {
+    height: 100%;
+    background: #20e0ff; /* bar biru muda */
+}
+
+/* Kecilkan label summary seperti INCOME (THIS MONTH), OUTCOME (THIS MONTH) */
+.fg-card-soft small.text-uppercase {
+    font-size: 0.65rem !important;
+    letter-spacing: 0.5px;
+}
